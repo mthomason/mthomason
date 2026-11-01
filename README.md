@@ -5,13 +5,13 @@ I enjoy building software for data and decision-making. Most of my work is in bu
 Most of my work is in Objective-C (iOS) and C#, and Python (FastAPI), but I can program most anything.  Most of my work is private, but here are a few public projects that I'd like to share.
 
 ## MAD (Mobile Analytics Document)
-[Repository](https://github.com/mthomason/MAD) • [Website](https://mad.everydayapps.com/) • [.mad File Type](https://mad.everydayapps.com/mad-file-type.html)
+[Repository](https://github.com/mthomason/MAD) • [Documentation](https://docs.everydayapps.com/) • [macOS App (.dmg)](https://github.com/mthomason/MAD/releases/download/v9.1.0-macos/MAD-Designer-macOS.dmg) • [Website](https://mad.everydayapps.com/) • [.mad File Type](https://mad.everydayapps.com/mad-file-type.html)
 
-MAD is a mobile-first business intelligence platform for iOS and macOS, built to bring full report and query design to mobile devices without tracking users or relying on server infrastructure.
+MAD is an open-source business intelligence platform for iOS, native macOS (`AppKit`), and headless Linux, built to bring full report and query design to mobile and desktop devices without tracking users or relying on server infrastructure.
 
-The repository is open source (MIT) and holds the MAD Designer and MAD Viewer apps, the embeddable headless engine, the `mad` command-line tool, and the open `.mad` document format — a portable file that bundles a report's query, layout, and formatting so reports move easily between devices.
+The repository is open source (MIT) and holds the MAD Designer and MAD Viewer apps (supporting PostgreSQL, MySQL/MariaDB, Microsoft SQL Server, and SQLite), the embeddable headless engine, the `mad` command-line tool, and the open `.mad` document format — a portable file that bundles a report's query, layout, and formatting so reports move easily between devices.
 
-The MAD Designer app is currently between App Store releases and returns in early 2027. [Sponsorship](https://github.com/sponsors/mthomason) funds the relaunch.
+On macOS, install with `brew install --cask mthomason/tap/mad-designer` or download the [`.dmg` release](https://github.com/mthomason/MAD/releases/tag/v9.1.0-macos). The iOS App Store release returns in early 2027; [sponsorship](https://github.com/sponsors/mthomason) funds the relaunch.
 
 ## Objective Morality
 [GitHub](https://github.com/mthomason/ObjectiveMorality) • [Website](https://mthomason.github.io/ObjectiveMorality/)
