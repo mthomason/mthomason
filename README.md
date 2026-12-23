@@ -1,8 +1,8 @@
-# Hi, I'm Michael Thomason
+# Howdy Y'all
 
-I enjoy building software for data and decision-making. Most of my work is in building business intelligence tools, but also educational and research applications.
+I build software for data and decision-making. Much of my work is in building business intelligence tools, but there is also some in educational and research applications.
 
-Most of my work is in Objective-C (iOS) and C#, and Python (FastAPI), but I can program most anything.  Most of my work is private, but here are a few public projects that I'd like to share.
+Below are a few of the projects I've made public.
 
 ## MAD (Mobile Analytics Document)
 [Repository](https://github.com/mthomason/MAD) • [Documentation](https://docs.everydayapps.com/) • [macOS App (.dmg)](https://github.com/mthomason/MAD/releases/download/v9.1.0-macos/MAD-Designer-macOS.dmg) • [Website](https://mad.everydayapps.com/) • [.mad File Type](https://mad.everydayapps.com/mad-file-type.html)
